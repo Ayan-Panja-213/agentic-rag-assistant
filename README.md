@@ -1,6 +1,6 @@
 # Agentic RAG Assistant
 
-[![CI](https://github.com/<your-username>/agentic-rag-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/agentic-rag-assistant/actions)
+[![CI](https://github.com/<Ayan-Panja-213>/agentic-rag-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/agentic-rag-assistant/actions)
 
 A production-style **agentic Retrieval-Augmented Generation** assistant. Instead of a single
 retrieve-and-answer pass, a **LangGraph** workflow grades its own retrieval, rewrites the query
